@@ -225,7 +225,7 @@ type Theme = typeof darkTheme;
 const allProjects = [
   {
   name: "Northfield Schools",
-  url: "https://northfieldschools.adliftdigital.com/",
+  url: "https://northfieldschools.in/",
   category: "Education & School CMS",
   desc: "Complete UI/UX design and custom WordPress development from scratch, featuring a custom CMS architecture, dynamic school content management, academics, admissions, faculty information, galleries and extracurricular activities, with technical SEO and responsive design.",
 },

@@ -223,6 +223,12 @@ type Theme = typeof darkTheme;
 // ── Data ───────────────────────────────────────────────────────────────────────
 
 const allProjects = [
+{
+  name: "JVL Papers",
+  url: "https://jvlpapers.com/",
+  category: "Manufacturing & Corporate Website",
+  desc: "Custom WordPress theme development from scratch without Elementor, featuring responsive page layouts, company information, product showcases, sustainability content, enquiry sections and easy-to-manage CMS functionality, with SEO-friendly structure and responsive design.",
+},
   {
   name: "Northfield Schools",
   url: "https://northfieldschools.in/",

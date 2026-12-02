@@ -223,6 +223,18 @@ type Theme = typeof darkTheme;
 // ── Data ───────────────────────────────────────────────────────────────────────
 
 const allProjects = [
+  {
+  name: "Global Future Immigration",
+  url: "https://globalfutureimmigration.com/",
+  category: "Immigration & Corporate Website",
+  desc: "Designed and developed a professional, responsive immigration consultancy website featuring custom UI/UX, U.S. immigration service pages (H1B, L1A, O-1 and EB-1), consultation enquiry forms, service showcases, contact integration and structured content sections, with mobile-responsive layouts and SEO-friendly implementation.",
+},
+  {
+  name: "Alpha Minds EQ – Free Webinar",
+  url: "https://alphamindseq.com/free-webinar/",
+  category: "Education & Webinar Landing Page",
+  desc: "Designed and developed a conversion-focused webinar landing page from scratch using HTML5, CSS3 and JavaScript, featuring responsive UI/UX, countdown timer, curriculum overview, expert mentor profiles, video previews, student registration form and interactive elements, optimized for mobile responsiveness and lead generation.",
+},
 {
   name: "JVL Papers",
   url: "https://jvlpapers.com/",

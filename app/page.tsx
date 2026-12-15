@@ -224,6 +224,12 @@ type Theme = typeof darkTheme;
 
 const allProjects = [
   {
+  name: "Trivas Neuron",
+  url: "https://trivasneuron.in/",
+  category: "Healthcare & Neurological Rehabilitation Website",
+  desc: "Designed and developed a professional, responsive healthcare website for Trivas Neuron, showcasing evidence-based neurological rehabilitation, advanced physiotherapy, and pediatric developmental therapies. Created custom UI/UX with structured therapy and service sections, patient-focused content, enquiry integration, and intuitive navigation. Implemented mobile-responsive layouts and SEO-friendly website architecture to enhance accessibility, user experience, and the clinic's digital presence.",
+},
+  {
   name: "Global Future Immigration",
   url: "https://globalfutureimmigration.com/",
   category: "Immigration & Corporate Website",
